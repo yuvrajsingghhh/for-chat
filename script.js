@@ -1,5 +1,5 @@
 // Abhi server nahi hai isliye placeholder
-const socket = io("http://localhost:3000");
+const socket = io("https://dischargeable-measly-marnie.ngrok-free.dev");
  // baad me change karenge
 
 const messages = document.getElementById("messages");
