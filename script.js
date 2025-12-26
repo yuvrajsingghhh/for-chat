@@ -1,5 +1,6 @@
 // Abhi server nahi hai isliye placeholder
-const socket = io("https://YOUR_NGROK_URL"); // baad me change karenge
+const socket = io("http://localhost:3000");
+ // baad me change karenge
 
 const messages = document.getElementById("messages");
 const msgInput = document.getElementById("msg");
